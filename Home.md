@@ -1,8 +1,8 @@
 # Welcome to the Skript 2.2 Fixes Wiki.
 
-I will be fixing bugs in Skript 2.2 to make 2.2 stabler. I am not taking over Skript, it's too clustered and I only dare to touch some things without possibly breaking stuff in Skript.
+_I will be fixing bugs in Skript 2.2 to make 2.2 stabler. I am not taking over Skript, it's too clustered and I only dare to touch some things without possibly breaking stuff in Skript._
 
-Contact me on Bukkit if you have any questions. **Name: Mirreducki**
+Contact me on Bukkit if you have any questions. Name: **Mirreducki**
 
 **See the closed issues page for info about what's fixed or press [HERE](https://github.com/Mirreski/Skript/issues?q=is%3Aissue+is%3Aclosed).** 
 

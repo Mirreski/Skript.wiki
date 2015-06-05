@@ -1,0 +1,13 @@
+Welcome to the Skript 2.2 Fixes Wiki.
+
+I will be fixing bugs in Skript 2.2 to make 2.2 stabler. I am not taking over Skript, it's too clustered and I only dare to touch some things without possibly breaking stuff in Skript.
+
+Contact me on Bukkit if you have any questions. Name: Mirreducki
+
+See the issues page for info about what's fixed.
+
+If you wish to try out my version of Skript go too: https://www.dropbox.com/sh/qubix8i86u216rs/AAATz1mjgYH6ySeUSr0NPYH-a?dl=0
+
+All future builds will be available at that link.
+
+I currently recommend the Skript 2.2 Fixes V3 version. But use the version on your own risk.

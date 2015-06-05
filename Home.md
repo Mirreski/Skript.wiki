@@ -6,7 +6,7 @@ Contact me on Bukkit if you have any questions. Name: Mirreducki
 
 **See the closed issues page for info about what's fixed or press [HERE](https://github.com/Mirreski/Skript/issues?q=is%3Aissue+is%3Aclosed).** 
 
-If you wish to try out my version of Skript go too: https://www.dropbox.com/sh/qubix8i86u216rs/AAATz1mjgYH6ySeUSr0NPYH-a?dl=0
+If you wish to try out my version of Skript go too: [HERE](https://www.dropbox.com/sh/qubix8i86u216rs/AAATz1mjgYH6ySeUSr0NPYH-a?dl=0)
 
 All future builds will be available at that link.
 

@@ -14,4 +14,6 @@ If you wish to try out my version of Skript go too: [HERE](https://www.dropbox.c
 
 All future builds will be available at that link.
 
-I currently recommend the Skript 2.2 Fixes V3 version. But remember use any of the versions on your own risk.
+I currently recommend the Skript 2.2 Fixes V5 version. But remember use any of the versions on your own risk.
+
+Things unsure if works correctly: Skript Hooks(They are untested).

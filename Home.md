@@ -10,7 +10,7 @@ _If you want to report a bug or anything you can do it in this [thread](http://d
 
 
 
-If you wish to try out my version of Skript go too: [HERE](https://www.dropbox.com/sh/qubix8i86u216rs/AAATz1mjgYH6ySeUSr0NPYH-a?dl=0)
+If you wish to try out my versions of Skript go too: [HERE](https://www.dropbox.com/sh/qubix8i86u216rs/AAATz1mjgYH6ySeUSr0NPYH-a?dl=0)
 
 All future builds will be available at that link.
 

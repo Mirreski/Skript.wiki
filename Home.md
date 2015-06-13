@@ -4,7 +4,7 @@ _I will be fixing bugs in Skript 2.2 to make 2.2 stabler. I am not taking over S
 
 Contact me on Bukkit if you have any questions. Name: **Mirreducki**
 
-**See the closed issues page for info about what's fixed/added or press [HERE](https://github.com/Mirreski/Skript/issues?q=is%3Aissue+is%3Aclosed).**
+**See the closed issues page for info about what's fixed/added or press [HERE](https://github.com/Mirreski/Skript/issues?q=assignee%3AMirreski+is%3Aclosed).**
 
 _If you want to report a bug or anything you can do it in this [thread](http://dev.bukkit.org/bukkit-plugins/skript/forum/misc/79333-list-of-bugs-in-skript-2-2/) or here at the issues page [HERE](https://github.com/Mirreski/Skript/issues)._
 

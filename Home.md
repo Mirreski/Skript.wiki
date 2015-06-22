@@ -1,5 +1,7 @@
 # Welcome to the Skript 2.2 Fixes Wiki.
 
+**Current Status:** I am taking a break since I am very sick and don't feel like coding.
+
 _I will be fixing bugs in Skript 2.2 to make 2.2 stabler. I am not taking over Skript, it's too clustered and I only dare to touch some things without possibly breaking stuff in Skript._
 
 Contact me on Bukkit if you have any questions. Name: **Mirreducki**

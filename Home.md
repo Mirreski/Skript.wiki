@@ -1,6 +1,6 @@
 # Welcome to the Skript 2.2 Fixes Wiki.
 
-**Current Status:** I am taking a break since I am very sick and don't feel like coding.
+**Current Status:** I am working on RandomSK this week(07).
 
 _I will be fixing bugs in Skript 2.2 to make 2.2 stabler. I am not taking over Skript, it's too clustered and I only dare to touch some things without possibly breaking stuff in Skript._
 
@@ -16,6 +16,6 @@ If you wish to try out my versions of Skript go too: [HERE](https://www.dropbox.
 
 All future builds will be available at that link.
 
-I currently recommend the Skript 2.2 Fixes V5 version. But remember use any of the versions on your own risk.
+I currently recommend the Skript 2.2 Fixes V7b or V8 version. Because a major bug my versions had in versions 1-6.
 
 Things unsure if works correctly: Skript Hooks(They are untested).

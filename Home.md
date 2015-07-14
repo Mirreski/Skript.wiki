@@ -16,6 +16,6 @@ If you wish to try out my versions of Skript go too: [HERE](https://www.dropbox.
 
 All future builds will be available at that link.
 
-I currently recommend the Skript 2.2 Fixes V7b or V8 version. Because a major bug my versions had in versions 1-6.
+I currently recommend the Skript 2.2 Fixes V7b, V8 or V8b version. Because a major bug my versions had in versions 1-6.
 
 Things unsure if works correctly: Skript Hooks(They are untested).

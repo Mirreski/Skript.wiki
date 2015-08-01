@@ -14,6 +14,6 @@ _If you want to report a bug or anything you can do it in this [thread](http://d
 
 If you wish to try out my versions of Skript go too: [HERE](https://www.dropbox.com/sh/qubix8i86u216rs/AAATz1mjgYH6ySeUSr0NPYH-a?dl=0)
 
-All future builds will be available at that link.
+All future builds will be available at that link. Use at your own risk.
 
 I currently recommend the Skript 2.2 Fixes V7b, V8 or V8b version. Because a major bug my versions had in versions 1-6.

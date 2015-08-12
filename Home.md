@@ -1,6 +1,6 @@
 # Welcome to the Skript 2.2 Fixes Wiki.
 
-**Current Status:** Switching between work on this and RandomSK while I don't do anything particular.
+**Current Status:** Working on a side project and learning JavaFX. Gonna be away during 08/13 - 08/15.
 
 _I will be fixing bugs in Skript 2.2 to make 2.2 stabler. I am not taking over Skript, it's too clustered and I only dare to touch some things without possibly breaking stuff in Skript._
 

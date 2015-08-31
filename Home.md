@@ -1,6 +1,6 @@
 # Welcome to the Skript 2.2 Fixes Wiki.
 
-**Current Status:** Working on a side project and learning JavaFX.
+**Current Status:** I got accepted into university suddenly and surprisingly today(08/31). So my own projects will be slowing down a lot. I will probably have a lot of studying, especially this first year.
 
 _I will be fixing bugs in Skript 2.2 to make 2.2 stabler. I am not taking over Skript, it's too clustered and I only dare to touch some things without possibly breaking stuff in Skript._
 
